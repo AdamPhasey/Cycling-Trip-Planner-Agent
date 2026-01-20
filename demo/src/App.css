@@ -1,0 +1,12 @@
+.app {
+  min-height: 100vh;
+  position: relative;
+}
+
+#root {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+}
